@@ -14,6 +14,12 @@ export async function runPipeline({ audioBuffer, history }) {
   const tAsr = now();
   if (config.pipelineMode === 'mock') {
     transcript = mock.mockTranscribe();
+  } else if (!audioBuffer?.length) {
+    return {
+      error: 'No audio received. Hold the button longer while speaking.',
+      stages,
+      total_ms: Math.round(now() - t0),
+    };
   } else {
     transcript = await gpu.transcribeAudio(audioBuffer);
   }
