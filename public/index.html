@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Interview Coach — Voice Tutor</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header>
+        <h1>Interview Coach</h1>
+        <p class="tagline">Real-time voice tutor for job interviews</p>
+        <p id="mode-badge" class="badge">Connecting…</p>
+      </header>
+
+      <section class="viz" aria-hidden="true">
+        <div id="pulse" class="pulse idle"></div>
+      </section>
+
+      <section class="transcript-panel">
+        <div class="line">
+          <span class="label">You</span>
+          <p id="user-text">—</p>
+        </div>
+        <div class="line">
+          <span class="label">Coach</span>
+          <p id="coach-text">Hold the button and ask about STAR stories, system design, or “tell me about yourself.”</p>
+        </div>
+      </section>
+
+      <section class="latency" id="latency" hidden>
+        <span>ASR <strong id="lat-asr">—</strong> ms</span>
+        <span>LLM <strong id="lat-llm">—</strong> ms</span>
+        <span>TTS <strong id="lat-tts">—</strong> ms</span>
+        <span>Total <strong id="lat-total">—</strong> ms</span>
+      </section>
+
+      <div class="controls">
+        <button id="talk-btn" type="button" disabled>Hold to talk</button>
+        <button id="sample-btn" type="button">Try sample question</button>
+      </div>
+
+      <p class="hint" id="hint">Uses open models on JarvisLabs when deployed in GPU mode.</p>
+    </main>
+    <script src="/app.js" type="module"></script>
+  </body>
+</html>

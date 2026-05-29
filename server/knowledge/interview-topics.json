@@ -1,0 +1,33 @@
+{
+  "defaultFocus": "behavioral STAR stories and concise technical explanations",
+  "categories": [
+    {
+      "name": "Behavioral (STAR)",
+      "tips": [
+        "Structure: Situation, Task, Action, Result in under 2 minutes",
+        "Quantify impact: metrics, timelines, team size"
+      ]
+    },
+    {
+      "name": "System design",
+      "tips": [
+        "Clarify requirements, scale, and SLAs before drawing boxes",
+        "Discuss trade-offs: consistency vs availability, cache layers"
+      ]
+    },
+    {
+      "name": "Coding interviews",
+      "tips": [
+        "Repeat the problem, pick examples, state brute force then optimize",
+        "Talk through complexity and edge cases before coding"
+      ]
+    },
+    {
+      "name": "Resume / tell me about yourself",
+      "tips": [
+        "Present: role + years + specialty; Past: 1 win; Future: why this role",
+        "Tie each bullet to a skill the job posting mentions"
+      ]
+    }
+  ]
+}

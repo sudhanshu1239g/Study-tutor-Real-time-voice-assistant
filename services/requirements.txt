@@ -1,0 +1,9 @@
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+faster-whisper==1.1.0
+torch>=2.1.0
+transformers>=4.46.0
+accelerate>=1.2.0
+piper-tts==1.2.0
+python-multipart==0.0.20
+pydantic==2.10.3
